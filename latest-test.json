@@ -1,9 +1,10 @@
 {
-  "versionCode": 20004,
-  "publishedAt": "2026-12-23T15:19:34Z",
-  "sizeBytes": 3189523,
-  "notes": "Digital ID barcode and scan mode",
-  "sha256": "3412f37f0ad54bd177269141cd8d146aa1cc58cbdf89caf5b70c22a3c4bf3352",
-  "apkUrl": "https://github.com/nikhil-alt1/nickey-releases/releases/download/test-5/nickey-test-test-5.apk",
-  "versionName": "test-5"
+    "sourceCommit":  "dd935b1af1799db52c44e3b80b52814d287253d5",
+    "publishedAt":  "2026-12-23T15:44:26Z",
+    "versionCode":  20005,
+    "apkUrl":  "https://github.com/nikhil-alt1/nickey-releases/releases/download/test-6/nickey-test-test-6.apk",
+    "sizeBytes":  3232835,
+    "notes":  "Nandu sync and NICKEY improvements (dd935b1)",
+    "versionName":  "test-6",
+    "sha256":  "c66e13131a95294372942b34643bd4e26a1a4f7f2e38acf1927de318f592af1d"
 }
