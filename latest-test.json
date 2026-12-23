@@ -1,1 +1,9 @@
-{"versionName": "test-4", "versionCode": 20003, "apkUrl": "https://github.com/nikhil-alt1/nickey-releases/releases/download/test-4/nickey-test-test-4.apk", "sha256": "1932f77012206ce0aa89a1c6187d4bc3bd095c6485c397e5b940a1c0f83f2f1b", "sizeBytes": 3189523, "notes": "Digital ID card with Code128 barcode + scan mode full brightness", "publishedAt": "2026-12-23T15:08:58Z"}
+{
+  "versionCode": 20004,
+  "publishedAt": "2026-12-23T15:19:34Z",
+  "sizeBytes": 3189523,
+  "notes": "Digital ID barcode and scan mode",
+  "sha256": "3412f37f0ad54bd177269141cd8d146aa1cc58cbdf89caf5b70c22a3c4bf3352",
+  "apkUrl": "https://github.com/nikhil-alt1/nickey-releases/releases/download/test-5/nickey-test-test-5.apk",
+  "versionName": "test-5"
+}
