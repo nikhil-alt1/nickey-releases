@@ -1,6 +1,1 @@
-{
-  "versionCode": 1,
-  "versionName": "test-1",
-  "apkUrl": "https://github.com/nikhil-alt1/nickey-releases/releases/download/test-1/nickey-test-test-1.apk",
-  "notes": "First NICKEY Test build with in-app updates"
-}
+{"versionName":"test-2","versionCode":20001,"apkUrl":"https://github.com/nikhil-alt1/nickey-releases/releases/download/test-2/nickey-test-test-2.apk","sha256":"ac8b747a0ce66243147dca365f5be1dbcf51a0c85d881a6a603f5e338c93a65b","sizeBytes":3156755,"notes":"Native exact-copy test app + Mid marks, papers, question banks, CGPA from mids","publishedAt":"2026-12-23T14:15:00Z"}
