@@ -1,10 +1,1 @@
-{
-    "sourceCommit":  "dd935b1af1799db52c44e3b80b52814d287253d5",
-    "publishedAt":  "2026-12-23T15:44:26Z",
-    "versionCode":  20005,
-    "apkUrl":  "https://github.com/nikhil-alt1/nickey-releases/releases/download/test-6/nickey-test-test-6.apk",
-    "sizeBytes":  3232835,
-    "notes":  "Nandu sync and NICKEY improvements (dd935b1)",
-    "versionName":  "test-6",
-    "sha256":  "c66e13131a95294372942b34643bd4e26a1a4f7f2e38acf1927de318f592af1d"
-}
+{"versionName": "test-7", "versionCode": 20006, "apkUrl": "https://github.com/nikhil-alt1/nickey-releases/releases/download/test-7/nickey-test-test-7.apk", "sha256": "38a3d9e37fa303a179bd58656fb46461c290783fa81f94e8bfa8656a0a74d6d3", "sizeBytes": 3205907, "notes": "Mid 1/Mid 2 real exam-section marks on-device, clean summary, CGPA avg/best", "publishedAt": "2026-12-24T03:15:00Z", "sourceCommit": "6395e921aeec4d1f26138ed04a2311afe15aa768"}
